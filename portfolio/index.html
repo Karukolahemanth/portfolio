@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Karukola Hemanth | Portfolio</title>
+    <meta name="description" content="Portfolio of Karukola Hemanth - Frontend Developer & B.Tech Student from Visakhapatnam, India.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+    <canvas id="matrix-canvas"></canvas>
+    <div id="progress-bar"></div>
+    <button id="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">KH<span>_dev</span></a>
+            <div class="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+            <ul class="nav-list">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-content">
+            <div class="hero-text reveal-left">
+                <span class="label">> initializing portfolio.exe ...</span>
+                <h1 class="glitch" data-text="Karukola Hemanth"><span class="typed-text"></span><span class="cursor"></span></h1>
+                <div class="subtitle">Frontend Developer</div>
+                <p>3rd-year B.Tech student. I build clean, responsive web interfaces and turn complex ideas into simple digital experiences — one commit at a time.</p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn">./view_projects</a>
+                    <a href="#contact" class="btn btn-outline">./contact_me</a>
+                </div>
+            </div>
+            <div class="hero-image reveal-right">
+                <div class="img-wrap">
+                    <img src="https://github.com/user-attachments/assets/010faf77-3d31-49ad-a35d-665b50ff1470" alt="Profile Image">
+                    <span class="corner corner-tl"></span>
+                    <span class="corner corner-tr"></span>
+                    <span class="corner corner-bl"></span>
+                    <span class="corner corner-br"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <div class="stats-strip">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item reveal delay-1"><h3 class="counter" data-target="3">0</h3><p>Years Learning</p></div>
+                <div class="stat-item reveal delay-2"><h3 class="counter" data-target="6">0</h3><p>Skills Mastered</p></div>
+                <div class="stat-item reveal delay-3"><h3 class="counter" data-target="100">0</h3><p>% Dedication</p></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>ABOUT</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-image reveal-left">
+                    <img src="https://github.com/user-attachments/assets/010faf77-3d31-49ad-a35d-665b50ff1470" alt="About Image">
+                </div>
+                <div class="about-text reveal-right">
+                    <h3>Hey, I'm Karukola Hemanth</h3>
+                    <p>B.Tech student at Anil Neerukonda Institute Of Technology And Sciences, Visakhapatnam. Passionate about full-stack development, cybersecurity, and building clean, functional web experiences.</p>
+
+                    <div class="creative-list">
+                        <h4>// Work Experience</h4>
+                        <ul>
+                            <li><span>💼</span>
+                                <div>
+                                    <strong>Full-Stack Web Development – EDUMOON INTERN</strong><br>
+                                    <small style="color:#4a7c59;">20th May 2025 – 27th June 2025 &nbsp;|&nbsp; Remote</small>
+                                    <p style="margin-top:6px;">Developed and maintained full-stack web applications using Python, integrating backend logic with frontend interfaces. Optimized database queries and backend processes for improved performance.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="creative-list">
+                        <h4>// Education</h4>
+                        <ul>
+                            <li><span>🎓</span><div><strong>Anil Neerukonda Institute Of Technology And Sciences</strong><br><small style="color:#4a7c59;">B.Tech &nbsp;|&nbsp; Visakhapatnam &nbsp;|&nbsp; Pursuing</small></div></li>
+                            <li><span>📘</span><div><strong>SR Junior College</strong> – Singupuram, Srikakulam<br><small style="color:#4a7c59;">Board Of Intermediate Education &nbsp;|&nbsp; Mar 2023</small></div></li>
+                            <li><span>📗</span><div><strong>Sri Chanakya High School</strong> – Koduru, Srikakulam<br><small style="color:#4a7c59;">Board Of Secondary Education &nbsp;|&nbsp; Jun 2021</small></div></li>
+                        </ul>
+                    </div>
+
+                    <div class="creative-list">
+                        <h4>// Certifications</h4>
+                        <ul>
+                            <li><span>🏆</span><div><strong>Internship Certificate</strong> – EduMoon &nbsp;<small style="color:#4a7c59;">| 20th May 2025</small></div></li>
+                            <li><span>🏅</span><div><strong>Claude Code</strong> – ANTHROPIC &nbsp;<small style="color:#4a7c59;">| 27th March 2026</small></div></li>
+                        </ul>
+                    </div>
+
+                    <a href="#contact" class="btn" style="margin-top: 30px;">./download_cv</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>SKILLS</h2>
+            </div>
+            <div class="skills-container">
+                <div class="skill-item reveal delay-1">
+                    <div class="skill-icon"><i class="fab fa-python"></i></div>
+                    <h3>Python</h3>
+                    <p>Building backend systems and automation scripts using Python with clean, efficient code.</p>
+                </div>
+                <div class="skill-item reveal delay-2">
+                    <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+                    <h3>Full-Stack Dev</h3>
+                    <p>Developing end-to-end web applications integrating frontend interfaces with backend logic.</p>
+                </div>
+                <div class="skill-item reveal delay-3">
+                    <div class="skill-icon"><i class="fab fa-html5"></i></div>
+                    <h3>Frontend Dev</h3>
+                    <p>Crafting responsive, pixel-perfect UIs using HTML, CSS, JavaScript and React.js.</p>
+                </div>
+                <div class="skill-item reveal delay-1">
+                    <div class="skill-icon"><i class="fas fa-database"></i></div>
+                    <h3>MySQL</h3>
+                    <p>Storing, organizing and querying relational data efficiently with MySQL databases.</p>
+                </div>
+                <div class="skill-item reveal delay-2">
+                    <div class="skill-icon"><i class="fab fa-git-alt"></i></div>
+                    <h3>Git & GitHub</h3>
+                    <p>Version control, collaboration, and project management using Git and GitHub workflows.</p>
+                </div>
+                <div class="skill-item reveal delay-3">
+                    <div class="skill-icon"><i class="fas fa-brain"></i></div>
+                    <h3>Machine Learning</h3>
+                    <p>Fundamentals of ML algorithms, data preprocessing and model building basics.</p>
+                </div>
+                <div class="skill-item reveal delay-4">
+                    <div class="skill-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Cyber Security</h3>
+                    <p>Understanding of security principles, threat analysis, and secure coding practices.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>PROJECTS</h2>
+            </div>
+            <div class="projects-container">
+                <div class="project-item reveal delay-1">
+                    <div class="project-image">
+                        <img src="autowire-preview.png" alt="AutoWire AI - Electrical Wiring Project">
+                    </div>
+                    <div class="project-info">
+                        <h3>AutoWire AI</h3>
+                        <p>An intelligent electrical wiring design tool that auto-generates circuit layouts for floor plans. Features color-coded wiring routes for Lighting (167.1m), Sockets (60.4m), and Heavy circuits (64.3m) with an interactive dashboard.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Full-Stack</span>
+                            <span>Deep Learning</span>
+                        </div>
+                        <a href="https://github.com/Karukolahemanth" class="btn">./view_project</a>
+                    </div>
+                </div>
+
+                <div class="project-item reveal delay-2">
+                    <div class="project-image">
+                        <img src="aegis-preview.png" alt="Aegis - Agentic Vulnerability Validation Framework">
+                    </div>
+                    <div class="project-info">
+                        <h3>Project Aegis v2.0.0</h3>
+                        <p>An agentic vulnerability validation framework for Kali Linux. Runs 7-phase automated security pipeline: Recon → Scan → Validate → PoC → Report. Integrates Nmap, Nikto, Nuclei & httpx for full-scope penetration testing.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Kali Linux</span>
+                            <span>OWASP 2025</span>
+                            <span>Cyber Security</span>
+                        </div>
+                        <a href="https://github.com/Karukolahemanth" class="btn">./view_project</a>
+                    </div>
+                </div>
+
+                <div class="project-item reveal delay-3">
+                    <div class="project-image">
+                        <img src="collabhub-preview.png" alt="CollabHub - Student Collaboration Platform">
+                    </div>
+                    <div class="project-info">
+                        <h3>Student CollabHub</h3>
+                        <p>A full-stack student collaboration platform built with Flask. Features user authentication, categorized post sharing (Notes, Projects, Resources, Events, Help Needed), file uploads up to 5MB, real-time search, and post management — all backed by SQLite.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Flask</span>
+                            <span>SQLite</span>
+                            <span>Full-Stack</span>
+                        </div>
+                        <a href="https://github.com/Karukolahemanth" class="btn">./view_project</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>CONTACT</h2>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Let's Talk About Your Project</h3>
+                    <p>I'm currently looking for new opportunities and my inbox is always open. Whether you have a
+                        question or just want to say hi, I'll try my best to get back to you!</p>
+                    <div class="contact-details">
+                        <div class="detail">
+                            <div class="detail-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Location</h4>
+                                <p>Visakhapatnam, India</p>
+                            </div>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Email</h4>
+                                <p>karukolahemanth1234@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>Phone</h4>
+                                <p>+91 9381254730</p>
+                            </div>
+                        </div>
+                        <div class="detail">
+                            <div class="detail-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="detail-content">
+                                <h4>LinkedIn</h4>
+                                <p><a href="https://www.linkedin.com/in/hemanthkarukola/" target="_blank" style="color:var(--primary);text-decoration:none;">linkedin.com/in/hemanthkarukola</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" id="name" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Your Email</label>
+                            <input type="email" id="email" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" class="form-control" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" class="form-control" required></textarea>
+                        </div>
+                        <button type="submit" class="btn">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-col">
+                    <h3>Karukola Hemanth</h3>
+                    <p>A passionate web developer creating beautiful and functional websites that provide great user
+                        experiences.</p>
+                    <div class="social-links">
+                        <a href="https://github.com"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/hemanthkarukola/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/_harsha__01_?igsh=MWYyYzhwdW9tNDRvaQ=="><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <div class="footer-links">
+                        <a href="#home">Home</a>
+                        <a href="#about">About</a>
+                        <a href="#skills">Skills</a>
+                        <a href="#projects">Projects</a>
+                        <a href="#contact">Contact</a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Info</h3>
+                    <div class="footer-links">
+                        <a href="#"><i class="fas fa-map-marker-alt"></i> Visakhapatnam, India</a>
+                        <a href="#"><i class="fas fa-phone"></i> +91 9381254730</a>
+                        <a href="#"><i class="fas fa-envelope"></i> karukolahemanth1234@gmail.com</a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Karukola Hemanth. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js">
+    </script>
+</body>
+
+</html>
